@@ -6,5 +6,5 @@ COPY app.py .
 USER nobody
 EXPOSE 8000
 CMD ["gunicorn", "-b", "0.0.0.0:8000", "app:app"]
-LABEL org.opencontainers.image.source=https://github.com/sajid-hussain-dev/devops-beginner-projects
-LABEL org.opencontainers.image.source=https://github.com/sajid-hussain-dev/devops-beginner-projects
+LABEL org.opencontainers.image.source=https://github.com/sajid-hussain-dev/devops-portfolio
+LABEL org.opencontainers.image.source=https://github.com/sajid-hussain-dev/devops-portfolio

@@ -1,4 +1,4 @@
-# DevOps Beginner Projects
+# devops-portfolio
 
 | Folder | What it does | Run |
 |---|---|---|
