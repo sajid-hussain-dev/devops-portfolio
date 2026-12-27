@@ -1,0 +1,15 @@
+services:
+  web:
+    image: ghcr.io/sajid-hussain-dev/devops-portfolio:latest
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    environment:
+      REDIS_HOST: redis
+    depends_on: [redis]
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes: [redis-data:/data]
+    command: redis-server --appendonly yes
+volumes:
+  redis-data:
