@@ -8,7 +8,7 @@ db = Redis(host=os.getenv("REDIS_HOST", "localhost"))
 
 @app.get("/")
 def home():
-    return f"Visits: {db.incr('visits')}\n"
+    return f"Total visits: {db.incr('visits')}\n"
 
 
 @app.get("/health")
